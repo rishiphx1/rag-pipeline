@@ -1,0 +1,36 @@
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/*
+!.vscode/settings.json
+.idea/
+
+# Generated / local data (keep directory via .gitkeep)
+data/*
+!data/.gitkeep
+indexes/*
+!indexes/.gitkeep
+chunks/*
+!chunks/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db

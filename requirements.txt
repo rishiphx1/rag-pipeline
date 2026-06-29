@@ -1,0 +1,10 @@
+# Core
+python-dotenv>=1.0.0
+
+# Add RAG dependencies as you implement each stage (ingestion, chunking, embedding, retrieval)
+faiss-cpu>=1.14.0
+numpy>=2.0.0
+PyPDF2>=3.0.1
+ollama>=0.6.2
+python-dotenv>=1.1.0
+requests>=2.32.0
