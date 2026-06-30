@@ -52,8 +52,8 @@ def embed_chunks(chunks):
 
 
 if __name__ == "__main__":
-    from document_loader import load_documents
-    from chunker import chunk_documents
+    from src.document_loader import load_documents
+    from src.chunker import chunk_documents
 
     docs = load_documents()
     chunks = chunk_documents(docs)

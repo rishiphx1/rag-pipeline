@@ -52,11 +52,11 @@ Answer:
 
 
 if __name__ == "__main__":
-    from document_loader import load_documents
-    from chunker import chunk_documents
-    from embedder import embed_chunks
-    from vector_store import VectorStore
-    from retriever import Retriever
+    from src.document_loader import load_documents
+    from src.chunker import chunk_documents
+    from src.embedder import embed_chunks
+    from src.vector_store import VectorStore
+    from src.retriever import Retriever
 
     docs = load_documents()
     chunks = chunk_documents(docs)

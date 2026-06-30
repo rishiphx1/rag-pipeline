@@ -11,7 +11,7 @@ the user's question.
 """
 
 from src.embedder import embed_text
-from srcvector_store import VectorStore
+from src.vector_store import VectorStore
 from src.document_loader import load_documents
 from src.chunker import chunk_documents
 from src.embedder import embed_chunks

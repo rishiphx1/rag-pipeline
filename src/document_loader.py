@@ -10,8 +10,8 @@ The loaded documents will be passed to chunker.py, where large documents
 are split into smaller pieces.
 """
 
-from src.pathlib import Path
-from src.pypdf2 import PdfReader
+from pathlib import Path
+from PyPDF2 import PdfReader
 
 
 def load_txt(file_path):
